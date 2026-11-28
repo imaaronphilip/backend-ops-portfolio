@@ -1,0 +1,21 @@
+{
+  "unique_recordings": 4,
+  "accepted": 2,
+  "review": 2,
+  "sites": [
+    {
+      "site_id": "SITE-A",
+      "unique_recordings": 2,
+      "accepted": 1,
+      "review": 1,
+      "accepted_hours": 0.16666666666666666
+    },
+    {
+      "site_id": "SITE-B",
+      "unique_recordings": 2,
+      "accepted": 1,
+      "review": 1,
+      "accepted_hours": 0.25
+    }
+  ]
+}

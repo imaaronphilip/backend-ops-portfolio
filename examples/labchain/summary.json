@@ -1,0 +1,109 @@
+{
+  "sample_count": 3,
+  "review_count": 1,
+  "no_readings": 1,
+  "samples": [
+    {
+      "sample": {
+        "id": "SAMPLE-A",
+        "label": "Fictional research sample",
+        "lower_c": 2.0,
+        "upper_c": 8.0,
+        "collected_at": "2026-11-20T09:00:00.000000+00:00"
+      },
+      "state": "processed",
+      "events": [
+        {
+          "event_id": "collect:SAMPLE-A",
+          "state": "collected",
+          "actor": "collector",
+          "location": "Field station",
+          "occurred_at": "2026-11-20T09:00:00.000000+00:00"
+        },
+        {
+          "event_id": "H001",
+          "state": "received",
+          "actor": "technician",
+          "location": "Lab",
+          "occurred_at": "2026-11-20T09:30:00.000000+00:00"
+        },
+        {
+          "event_id": "H002",
+          "state": "processed",
+          "actor": "analyst",
+          "location": "Lab",
+          "occurred_at": "2026-11-20T10:00:00.000000+00:00"
+        }
+      ],
+      "readings": [
+        {
+          "reading_id": "TEMP001",
+          "recorded_at": "2026-11-20T09:05:00.000000+00:00",
+          "temperature_c": 4.0
+        },
+        {
+          "reading_id": "TEMP002",
+          "recorded_at": "2026-11-20T09:10:00.000000+00:00",
+          "temperature_c": 5.0
+        },
+        {
+          "reading_id": "TEMP003",
+          "recorded_at": "2026-11-20T09:20:00.000000+00:00",
+          "temperature_c": 9.5
+        }
+      ],
+      "excursion_observations": 1,
+      "review_status": "review"
+    },
+    {
+      "sample": {
+        "id": "SAMPLE-B",
+        "label": "Fictional research sample",
+        "lower_c": 2.0,
+        "upper_c": 8.0,
+        "collected_at": "2026-11-20T09:00:00.000000+00:00"
+      },
+      "state": "collected",
+      "events": [
+        {
+          "event_id": "collect:SAMPLE-B",
+          "state": "collected",
+          "actor": "collector",
+          "location": "Field station",
+          "occurred_at": "2026-11-20T09:00:00.000000+00:00"
+        }
+      ],
+      "readings": [
+        {
+          "reading_id": "TEMP004",
+          "recorded_at": "2026-11-20T09:10:00.000000+00:00",
+          "temperature_c": 4.2
+        }
+      ],
+      "excursion_observations": 0,
+      "review_status": "within_configured_range"
+    },
+    {
+      "sample": {
+        "id": "SAMPLE-C",
+        "label": "Fictional research sample",
+        "lower_c": 2.0,
+        "upper_c": 8.0,
+        "collected_at": "2026-11-20T09:00:00.000000+00:00"
+      },
+      "state": "collected",
+      "events": [
+        {
+          "event_id": "collect:SAMPLE-C",
+          "state": "collected",
+          "actor": "collector",
+          "location": "Field station",
+          "occurred_at": "2026-11-20T09:00:00.000000+00:00"
+        }
+      ],
+      "readings": [],
+      "excursion_observations": 0,
+      "review_status": "no_readings"
+    }
+  ]
+}

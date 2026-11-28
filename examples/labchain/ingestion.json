@@ -1,0 +1,15 @@
+{
+  "inserted": 4,
+  "duplicate": 1,
+  "rejected": 2,
+  "errors": [
+    {
+      "line": 7,
+      "reason": "Unknown sample"
+    },
+    {
+      "line": 8,
+      "reason": "Temperature must be finite"
+    }
+  ]
+}

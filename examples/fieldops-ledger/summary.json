@@ -1,0 +1,34 @@
+{
+  "as_of": "2026-11-20T12:00:00.000000+00:00",
+  "bookings": 2,
+  "in_field": 1,
+  "overdue": 1,
+  "deployments": [
+    {
+      "id": "D001",
+      "site_id": "S01",
+      "equipment_id": "R01",
+      "operator": "operator-a",
+      "start_at": "2026-11-20T09:00:00.000000+00:00",
+      "end_at": "2026-11-20T11:00:00.000000+00:00",
+      "status": "checked_out",
+      "checkout_at": "2026-11-20T09:00:00.000000+00:00",
+      "returned_at": null,
+      "site": "Training kitchen",
+      "equipment": "Camera rig 01"
+    },
+    {
+      "id": "D002",
+      "site_id": "S02",
+      "equipment_id": "R02",
+      "operator": "operator-b",
+      "start_at": "2026-11-20T10:00:00.000000+00:00",
+      "end_at": "2026-11-20T13:00:00.000000+00:00",
+      "status": "planned",
+      "checkout_at": null,
+      "returned_at": null,
+      "site": "Workshop simulation",
+      "equipment": "Camera rig 02"
+    }
+  ]
+}

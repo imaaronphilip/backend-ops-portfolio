@@ -1,0 +1,18 @@
+{
+  "first": {
+    "run_id": 1,
+    "rows": 8,
+    "accepted": 2,
+    "review": 2,
+    "duplicate": 1,
+    "rejected": 3
+  },
+  "retry": {
+    "run_id": 2,
+    "rows": 8,
+    "accepted": 0,
+    "review": 0,
+    "duplicate": 5,
+    "rejected": 3
+  }
+}

@@ -1,0 +1,9 @@
+recording_id,site_id,operator_id,captured_at,uploaded_at,duration_s,fps,dropped_fraction,content_sha256
+REC001,SITE-A,OP-A,2026-11-20T09:00:00Z,2026-11-20T10:00:00Z,600,30,0.01,aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+REC002,SITE-A,OP-B,2026-11-20T09:00:00Z,2026-11-20T10:00:00Z,20,20,0.08,bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+REC003,SITE-B,OP-C,2026-11-18T09:00:00Z,2026-11-20T10:00:00Z,300,30,0.02,cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+REC001,SITE-A,OP-A,2026-11-20T09:00:00Z,2026-11-20T10:00:00Z,600,30,0.01,aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+REC001,SITE-A,OP-A,2026-11-20T09:00:00Z,2026-11-20T10:00:00Z,700,30,0.01,aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+REC004,SITE-B,OP-D,2026-11-20T09:00:00Z,2026-11-20T10:00:00Z,NaN,30,0.01,dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd
+REC005,SITE-B,OP-D,2026-11-20T09:00:00Z,2026-11-20T10:00:00Z,300,30,0.01,aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+REC006,SITE-B,OP-E,2026-11-20T09:00:00Z,2026-11-20T10:00:00Z,900,30,0.01,ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
